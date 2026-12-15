@@ -1,4 +1,6 @@
-# HeadLine: Workflow
+# Headline: Workflow
+
+> Headline is the upgraded version of my earlier RSS feed aggregator, [LetsGo-](https://github.com/shivamsi1404/LetsGo-).
 
 This document describes how data moves through the system, stage by stage. It covers the pipeline only: no motivation, no feature pitch.
 

@@ -1,4 +1,4 @@
-# Headline: Workflow
+# HeadLine: Workflow
 
 This document describes how data moves through the system, stage by stage. It covers the pipeline only: no motivation, no feature pitch.
 
